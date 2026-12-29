@@ -18,7 +18,7 @@ h4{font-size:1.1rem;margin:0}
 section{padding:44px 0;border-bottom:1px solid var(--line)}
 section:last-child{border:0}
 .intro{display:flex;gap:36px;align-items:flex-start}
-.intro img,.nophoto{width:240px;height:300px;object-fit:cover;border-radius:6px;flex:none}
+.intro img,.nophoto{width:260px;height:325px;object-fit:cover;border-radius:6px;flex:none}
 .nophoto{display:grid;place-items:center;background:#eef1ee;color:var(--muted)}
 .role,.meta{color:var(--muted);margin:4px 0 8px}
 .links a{margin-right:18px}
